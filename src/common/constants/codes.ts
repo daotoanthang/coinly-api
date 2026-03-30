@@ -1,0 +1,4 @@
+export const CODES = {
+  OTP_SENT: 'OTP_SENT',
+  EMAIL_VERIFIED: 'EMAIL_VERIFIED',
+};
